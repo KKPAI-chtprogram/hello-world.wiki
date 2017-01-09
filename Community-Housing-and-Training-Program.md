@@ -1,5 +1,5 @@
 # Community Housing and Training Program
-a multifaceted, comprehensive and innovative program
+** a multifaceted, comprehensive and innovative program
 
 Program Summary
 
