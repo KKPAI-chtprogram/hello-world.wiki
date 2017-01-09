@@ -1,21 +1,7 @@
 ## Welcome to the chtprogram.github.io wiki!
 
 ## a multifaceted, comprehensive and innovative program
-# Programs and Services
 
-**HOUSING**
-
-**EDUCATION**
-
-**VALUES FORMATION**
-
-**TECHNICAL and LIVELIHOOD SKILLS TRAINING ASSISTANCE**
-
-**LEADERSHIP and COUNSELING**
-
-**COOPERATIVE**
-
-**Facilitating Relief Assistance**
 # Program's Needs and Appeal
 
 **DONATION APPEAL**
