@@ -74,7 +74,9 @@ To be able to become a good model in leading and abiding the expected standard n
 
 # Program Results
 
-job placement and post-graduation follow-up
+**Job Placement and Post-Graduation Follow-up**
+
+
 The one-year CHT Program will offer participants a solid cognitive, developmental, and experiential foundation for future life and work. However, training and education require substantive follow-up of job placement and continuing counselling services for program graduates.
 
 During the last month of the CHT Program, as participants focus on interview and oral written skills (development of resume) in their speech, writing and leadership counselling classes, they will become familiar with job in the locality. Applicants will receive support in the form of counselling services as appropriate.
