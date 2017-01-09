@@ -1,3 +1,3 @@
 # Welcome to the chtprogram.github.io wiki!
 
-**multifaceted**, **comprehensive** and **innovative** program 
+## a multifaceted, comprehensive and innovative program 
